@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "epias": {
+      "type": "stdio",
+      "command": ".venv/Scripts/python.exe",
+      "args": ["-m", "epias_mcp.server"]
+    }
+  }
+}
